@@ -11,7 +11,7 @@ DEFAULT_IGNORE_DIRS = {
     # Python
     "__pycache__",
     "venv",
-    ".venv",
+    ".venv*",
     "env",
     ".env",
     ".mypy_cache",
@@ -21,6 +21,7 @@ DEFAULT_IGNORE_DIRS = {
     "build",
     "dist",
     # JS / Node
+    "package*.json",
     "node_modules",
     "bower_components",
     ".parcel-cache",
@@ -85,4 +86,5 @@ DEFAULT_IGNORE_DIRS = {
     "*.retry",
     "sandbox",
     "inventory.ini",
+    "vendor",
 }
